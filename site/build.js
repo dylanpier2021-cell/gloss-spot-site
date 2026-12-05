@@ -256,6 +256,17 @@ function textBlock(t) {
   return sec("sec-text", `<div class="txt reveal">${t.eyebrow ? `<p class="eyebrow">${t.eyebrow}</p>` : ""}<h2>${t.heading}</h2>${paras}${bul}</div>`);
 }
 
+// Embedded GHL booking calendar (used where a service has its own calendar, e.g. window tint).
+function calEmbed(c) {
+  const src = `https://api.leadconnectorhq.com/widget/booking/${c.calendarId}`;
+  return `<section class="sec sec-book" id="book"><div class="wrap">
+  ${head(c.eyebrow || "Book online", c.heading, c.sub || "")}
+  <div class="reveal"><iframe id="${c.calendarId}_cal" title="${esc(c.title || c.heading)}" src="${src}?utm_source=website&amp;utm_campaign=${esc(c.campaign || "booking")}" loading="lazy" scrolling="no" style="width:100%;min-height:720px;border:none;overflow:hidden"></iframe></div>
+  <p class="center">Rather talk it through? <a href="tel:${biz.tel}" data-track="call">Call or text ${biz.phone}</a>.</p>
+</div></section>
+<script src="https://link.msgsndr.com/js/form_embed.js" async></script>`;
+}
+
 function compareBlock(c) {
   const th = c.cols.map((x) => `<th scope="col">${x}</th>`).join("");
   const tr = c.rows.map(([h, ...v]) => `<tr><th scope="row">${h}</th>${v.map((x) => `<td>${x}</td>`).join("")}</tr>`).join("");
@@ -535,7 +546,7 @@ function pageSchema(page) {
 // ── page render ─────────────────────────────────────────────────────────────
 const RENDER = {
   benefits, serviceCards, beforeAfter: beforeAfterBlock, prices, faq: faqBlock, related, steps,
-  reviews: reviewsBlock, membershipBanner, story: storyBlock, text: textBlock, compare: compareBlock,
+  reviews: reviewsBlock, membershipBanner, story: storyBlock, text: textBlock, compare: compareBlock, calEmbed,
   cities: citiesBlock, gallery: galleryBlock, shopPhotos, insta: instaBlock, calculator: calculatorBlock, post: postBlock,
   postList, contact: contactBlock, legal: legalBlock, quote: quoteForm,
   allReviews: () => sec("sec-rev", `<ul class="rvs rvs-all">${reviewCards(reviews)}</ul><p class="center"><a class="btn btn-o btn-s" href="${biz.googleReviews}" target="_blank" rel="noopener">See every review on Google</a></p>`),

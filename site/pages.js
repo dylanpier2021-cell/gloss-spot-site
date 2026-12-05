@@ -289,7 +289,7 @@ const secondary = [
 // ── Quote-only pages (services not on the main price list) ──
 const quoteOnly = [
   ["window-tint", "Window Tint", "Window Tint Champaign, IL – Get a Quote | The Gloss Spot", "Window tint in Champaign, IL for heat, UV and privacy. Send your vehicle and a photo and get a window tint quote by text. Call 217-600-2108.", "Cooler cabin, more privacy. Get a price by text.", "Window Tint",
-    [["sun", "Less heat and glare", "Tint cuts heat and UV through the glass."], ["shield", "More privacy", "Keep what's in your car out of sight."], ["chat", "Quote by text", "Send your vehicle and a photo. We'll text a price."]]],
+    [["sun", "Less heat and glare", "Tint cuts heat and UV through the glass."], ["shield", "More privacy", "Keep what's in your car out of sight."], ["calendar", "Weekend booking", "Book a Saturday or Sunday slot online."]]],
   ["headlight", "Headlight Restoration", "Headlight Restoration Champaign, IL – Quote | Gloss Spot", "Headlight restoration in Champaign, IL: both headlights restored to clear for $100, done today. Book online or call 217-600-2108.", "Both headlights, foggy to clear, $100. Done today.", "Headlight Restoration",
     [["sun", "Clearer at night", "Restored lenses let more light through."], ["sparkle", "Looks newer", "Cloudy headlights age a car fast."], ["camera", "Photo quote", "Send a photo of your headlights for a price."]]],
   ["engine", "Engine Bay Detailing", "Engine Bay Detailing Champaign, IL – Quote | Gloss Spot", "Engine bay detailing in Champaign, IL. A clean, dressed engine bay for selling, showing or peace of mind. Get a quote by text or call today.", "A clean bay for selling, showing or peace of mind.", "Engine Bay Detail",
@@ -308,6 +308,25 @@ const quotePages = quoteOnly.map(([path, crumb, title, description, lead, svc, b
     ["related", path === "headlight" ? [R.headlight, R.packages, R.ceramic, R.contact] : [R.packages, R.ceramic, R.contact, R.reviews]],
   ],
 }));
+// Window tint: one carbon package, $299 estimate, booked on its own GHL calendar.
+const tp = quotePages.find((p) => p.path === "window-tint");
+Object.assign(tp, {
+  title: "Window Tint Champaign, IL – $299 Carbon | The Gloss Spot",
+  description: "Carbon window tint in Champaign, IL: the whole car, legal shades, about $299. Book a weekend slot online or call 217-600-2108 for a quote.",
+  lead: "Carbon tint, the whole car, about $299. Legal shades, done right.",
+  ctas: ["book", "call"],
+  noBook: true,
+  blocks: [
+    ["benefits", tp.blocks[0][1]],
+    ["text", { eyebrow: "Pricing", heading: "One package: carbon tint, all around", paras: [
+      "Quality carbon film on every window, kept within Illinois legal limits. Estimated <strong>$299</strong> for the whole car.",
+      "Every car is a little different, so call or text us for your exact quote. We're flexible and reasonable on pricing and scheduling.",
+    ], bullets: ["Carbon film that won't fade purple", "Every side and rear window", "Legal shades for Illinois", "Call or text for your exact quote"] }],
+    ["calEmbed", { calendarId: biz.ghlTintCalendarId, heading: "Book your tint", sub: "Weekend appointments, Saturday and Sunday. Pick a time below.", title: "Book window tint", campaign: "window-tint" }],
+    tp.blocks[tp.blocks.length - 1],
+  ],
+});
+
 // Put Robert's headlight review first on that page.
 const hp = quotePages.find((p) => p.path === "headlight");
 hp.blocks[1] = ["text", { eyebrow: "Google review", heading: "“Gloss Spot cleared them right up.”", paras: [`“${reviews.find((r) => r.name === "Robert Wengert").text}”`, "Robert Wengert"] }];

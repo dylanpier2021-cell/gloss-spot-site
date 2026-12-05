@@ -36,6 +36,9 @@ export const biz = {
   logo: "https://res.cloudinary.com/djp1yfsj5/image/upload/f_auto,q_auto,w_400/Gloss_Spot_5_ranrsj.png",
   favicon: "https://res.cloudinary.com/djp1yfsj5/image/upload/f_auto,q_auto,w_64/Gloss_Spot_500_x_500_px_1_eviirr",
   ghlCalendarId: "pR5kB7NNiIu7tnoGPBI5",
+  // Window Tint has its own GHL calendar (weekends only, assigned to Dom).
+  // The /window-tint page embeds it instead of the detailing booking widget.
+  ghlTintCalendarId: "sEW8VzcFeiHrxQv5r1Sk",
   ghlChatWidgetId: "685d898ba8069128b9ba306b",
   // Referral offer stays hidden until Dom confirms it. Set true to show
   // "Send a friend. You both get $25 off." in the footer.
