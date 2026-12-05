@@ -402,15 +402,28 @@ Now every car comes to 606 N. Country Fair Dr, where we have the light, water an
 
 ### /window-tint
 
-- **Title** (56): Window Tint Champaign, IL – Get a Quote | The Gloss Spot
-- **Meta** (140): Window tint in Champaign, IL for heat, UV and privacy. Send your vehicle and a photo and get a window tint quote by text. Call 217-600-2108.
+- **Title** (54): Window Tint Champaign, IL – From $299 | The Gloss Spot
+- **Meta** (139): Window tint in Champaign, IL: carbon from $299, ceramic from $600. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.
 - **H1:** Window Tint in Champaign, IL
-- **Hero line:** Cooler cabin, more privacy. Get a price by text.
-- **Buttons:** Get a Quote · Call Now
+- **Hero line:** Carbon from $299. Ceramic from $600. Legal shades, done right.
+- **Buttons:** Book Now · Call Now
 
 - **Less heat and glare**: Tint cuts heat and UV through the glass.
 - **More privacy**: Keep what's in your car out of sight.
-- **Quote by text**: Send your vehicle and a photo. We'll text a price.
+- **Weekend booking**: Book a Saturday or Sunday slot online.
+**Carbon or ceramic, whole car**
+
+| | Carbon | Ceramic |
+|---|---|---|
+| Sedans / cars | From $299 | From $600 |
+| SUVs and bigger | Call for a quote | From $670 |
+| Best for | Privacy and glare | Max heat rejection |
+**Every car is a little different**
+
+These prices are rough estimates so you know what to expect. Every window gets tinted within Illinois legal limits.
+
+Your exact price depends on your vehicle. Call or text us for a quote. We're flexible and reasonable on pricing and scheduling.
+
 
 ### /headlight
 
