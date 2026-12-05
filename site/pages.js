@@ -311,18 +311,23 @@ const quotePages = quoteOnly.map(([path, crumb, title, description, lead, svc, b
 // Window tint: one carbon package, $299 estimate, booked on its own GHL calendar.
 const tp = quotePages.find((p) => p.path === "window-tint");
 Object.assign(tp, {
-  title: "Window Tint Champaign, IL – $299 Carbon | The Gloss Spot",
-  description: "Carbon window tint in Champaign, IL: the whole car, legal shades, about $299. Book a weekend slot online or call 217-600-2108 for a quote.",
-  lead: "Carbon tint, the whole car, about $299. Legal shades, done right.",
+  title: "Window Tint Champaign, IL – From $299 | The Gloss Spot",
+  description: "Window tint in Champaign, IL: carbon from $299, ceramic from $600. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.",
+  lead: "Carbon from $299. Ceramic from $600. Legal shades, done right.",
   ctas: ["book", "call"],
   noBook: true,
   blocks: [
     ["benefits", tp.blocks[0][1]],
-    ["text", { eyebrow: "Pricing", heading: "One package: carbon tint, all around", paras: [
-      "Quality carbon film on every window, kept within Illinois legal limits. Estimated <strong>$299</strong> for the whole car.",
-      "Every car is a little different, so call or text us for your exact quote. We're flexible and reasonable on pricing and scheduling.",
-    ], bullets: ["Carbon film that won't fade purple", "Every side and rear window", "Legal shades for Illinois", "Call or text for your exact quote"] }],
-    ["calEmbed", { calendarId: biz.ghlTintCalendarId, heading: "Book your tint", sub: "Weekend appointments, Saturday and Sunday. Pick a time below.", title: "Book window tint", campaign: "window-tint" }],
+    ["compare", { eyebrow: "Pricing", heading: "Carbon or ceramic, whole car", cols: ["Carbon", "Ceramic"], rows: [
+      ["Sedans / cars", "From $299", "From $600"],
+      ["SUVs and bigger", "Call for a quote", "From $670"],
+      ["Best for", "Privacy and glare", "Max heat rejection"],
+    ] }],
+    ["text", { eyebrow: "Rough estimates", heading: "Every car is a little different", paras: [
+      "These prices are rough estimates so you know what to expect. Every window gets tinted within Illinois legal limits.",
+      "Your exact price depends on your vehicle. Call or text us for a quote. We're flexible and reasonable on pricing and scheduling.",
+    ] }],
+    ["calEmbed", { calendarId: biz.ghlTintCalendarId, heading: "Book your tint", sub: "Saturday and Sunday, 6 AM to 5 PM. Drop it off and we'll take care of it.", title: "Book window tint", campaign: "window-tint" }],
     tp.blocks[tp.blocks.length - 1],
   ],
 });
