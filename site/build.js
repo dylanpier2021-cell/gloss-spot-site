@@ -137,7 +137,7 @@ function benefits(b) {
 function serviceCards() {
   const cards = [
     { h: "Detailing", p: "Express, Full and Lux packages.", from: 90, link: "packages-champaign-county", photo: "vWhiteYukon", svc: "full" },
-    { h: "Ceramic + Correction", p: "Years of gloss and easy washes.", from: 1100, link: "ceramic-coating-champaign-county", photo: "vCorvette", svc: "ceramic" },
+    { h: "Ceramic + Correction", p: "Years of gloss and easy washes.", from: 600, link: "ceramic-coating-champaign-county", photo: "vCorvette", svc: "ceramic" },
     { h: "PPF / Wraps", p: "Clear armor or a whole new color.", from: 800, link: "ppf-champaign-county", photo: "vMatteBmw", alt: "vehicle-protection" },
   ];
   const html = cards.map((c) => `<a class="scard reveal" href="${href(c.link)}">
@@ -174,14 +174,14 @@ function priceCard(kind, page) {
     rows(sizes, pkg.prices.map(money)) + incl(pkg.includes) + bookBtn(pkg.key, `Book ${pkg.name}`), open, pkg.popular ? "Most booked" : "");
   switch (kind) {
     case "detail": return detailPackages.map((p) => pkgCard(p, false)).join("");
-    case "express": case "full": case "lux": {
+    case "express": case "interior": case "full": case "lux": {
       const p = detailPackages.find((x) => x.key === kind);
       return pkgCard(p, true);
     }
     case "ceramic": {
       const tbl = `<table class="pt pt-grid"><thead><tr><th></th>${ceramic.tiers.map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${ceramicSizes.map((s, i) => `<tr><th scope="row">${s}</th>${ceramic.prices[i].map((v) => `<td>${money(v)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-      return card("Ceramic Coating", "Paint correction included with every package.", money(ceramic.prices[0][0]),
-        tbl + incl(ceramic.includes) + `<div class="pc-ctas">${bookBtn("ceramic", "Book Ceramic")}${quoteBtn("Ceramic Coating", "btn-o")}</div>`, true);
+      return card("Ceramic Coating", "1, 3, 6 or 10-year coatings.", money(ceramic.prices[0][0]),
+        tbl + `<p class="pc-note">${ceramic.maintenance}</p>` + incl(ceramic.includes) + `<div class="pc-ctas">${bookBtn("ceramic", "Book Ceramic")}${quoteBtn("Ceramic Coating", "btn-o")}</div>`, true);
     }
     case "correction": {
       const lux = detailPackages.find((x) => x.key === "lux");
@@ -362,7 +362,7 @@ function bookingWidget() {
       <div class="bk-b">
         <div class="opts" role="radiogroup" aria-label="Service">
           ${detailPackages.map((p) => `<button type="button" class="opt" data-svc="${p.key}" role="radio" aria-checked="false"><b>${p.name}</b><small>${p.short}</small><em>from ${money(p.prices[0])}</em></button>`).join("")}
-          <button type="button" class="opt" data-svc="ceramic" role="radio" aria-checked="false"><b>Ceramic Coating</b><small>Paint correction included.</small><em>from ${money(ceramic.prices[0][0])}</em></button>
+          <button type="button" class="opt" data-svc="ceramic" role="radio" aria-checked="false"><b>Ceramic Coating</b><small>1, 3, 6 or 10-year coatings.</small><em>from ${money(ceramic.prices[0][0])}</em></button>
         </div>
         <div class="tiers" data-tiers hidden><span class="muted small">Coating length:</span>${ceramic.tiers.map((t, i) => `<button type="button" class="chip" data-tier="${i}">${t}</button>`).join("")}</div>
         <p class="muted small">PPF, wraps or membership? <a href="/ppf-champaign-county#quote">Get a quote</a> or call <a href="tel:${biz.tel}">${biz.phone}</a>.</p>
@@ -436,7 +436,7 @@ export const SERVICES_SCHEMA = [
   { name: "Express Detail", low: 90, high: 145, url: "packages-champaign-county" },
   { name: "Full Detail", low: 225, high: 315, url: "full-service-detailing-champaign-il" },
   { name: "Lux Package (Full Detail + Paint Correction)", low: 325, high: 550, url: "paint-correction-champaign-county" },
-  { name: "Ceramic Coating", low: 1100, high: 2550, url: "ceramic-coating-champaign-county" },
+  { name: "Ceramic Coating", low: 600, high: 1950, url: "ceramic-coating-champaign-county" },
   { name: "Paint Protection Film (PPF)", low: 800, high: 5500, url: "ppf-champaign-county" },
   { name: "Vehicle Wraps", low: 800, high: 3600, url: "car-wraps-champaign-county" },
   { name: "Exterior Maintenance (4 exterior details/month)", low: 149, high: 149, url: "membership", unit: "MON" },

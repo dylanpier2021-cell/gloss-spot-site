@@ -1,7 +1,7 @@
 // Every page on the site: URL, title, meta, H1, hero line, buttons, blocks.
 // Titles must stay under 60 characters and descriptions under 155; the build
 // refuses to run otherwise. Every URL from the old site is still here (1:1).
-import { biz, cities, posts, faqs, reviews } from "./content.js";
+import { biz, cities, posts, faqs, reviews, tint } from "./content.js";
 
 const CALL = "Call 217-600-2108.";
 export const redirectsAdded = [["/members", "/membership"], ["/packages", "/packages-champaign-county"], ["/ceramic", "/ceramic-coating-champaign-county"], ["/paint-correction", "/paint-correction-champaign-county"], ["/ppf", "/ppf-champaign-county"], ["/car-wraps", "/car-wraps-champaign-county"], ["/blog/ceramic-vs-wax", "/blog"], ["/blog/detailing-cost", "/blog"], ["/blog/how-often", "/blog"], ["/blog/mobile-vs-shop", "/blog"]];
@@ -46,14 +46,14 @@ const core = [
   {
     path: "ceramic-coating-champaign-county", oldPath: "ceramic", crumb: "Ceramic Coating", quote: "Ceramic Coating", bookSvc: "ceramic",
     title: "Ceramic Coating Champaign, IL – Book Now | The Gloss Spot",
-    description: "Ceramic coating in Champaign, IL with paint correction included. 3, 6 and 10-year coatings from $1,100. Book online or get a quote by text.",
+    description: "Ceramic coating in Champaign, IL. 1, 3, 6 and 10-year coatings from $600. Book online or get a quote by text today.",
     h1: "Ceramic Coating in <em>Champaign, IL</em>",
     lead: "Years of gloss and easy washes. Paint correction included.",
     hero: { photo: "vCorvette" },
     ctas: ["book", "quote"],
-    service: { name: "Ceramic Coating", low: 1100, high: 2550 },
+    service: { name: "Ceramic Coating", low: 600, high: 1950 },
     blocks: [
-      ["benefits", [["drop", "Water beads right off", "Rain and road grime rinse away with less scrubbing."], ["sparkle", "Correction included", "We polish your paint first, so the coating locks in a clean finish."], ["shield", "3, 6 or 10 years", "Pick the protection that fits how long you'll keep the car."]]],
+      ["benefits", [["drop", "Water beads right off", "Rain and road grime rinse away with less scrubbing."], ["sparkle", "Correction included", "We polish your paint first, so the coating locks in a clean finish."], ["shield", "1, 3, 6 or 10 years", "Pick the protection that fits how long you'll keep the car."]]],
       ["beforeAfter"],
       ["prices", "ceramic"],
       ["faq", "ceramic"],
@@ -159,7 +159,7 @@ const secondary = [
       ["compare", { eyebrow: "Everything we do", heading: "Pick what your car needs", cols: ["What it does", "From"], rows: [
         ["<a href=\"/packages-champaign-county\">Detailing</a>", "Cleans inside and out", "$90"],
         ["<a href=\"/paint-correction-champaign-county\">Paint correction</a>", "Removes swirls and haze", "$325"],
-        ["<a href=\"/ceramic-coating-champaign-county\">Ceramic coating</a>", "Years of gloss, easy washes", "$1,100"],
+        ["<a href=\"/ceramic-coating-champaign-county\">Ceramic coating</a>", "Years of gloss, easy washes", "$600"],
         ["<a href=\"/ppf-champaign-county\">PPF</a>", "Stops rock chips", "$800"],
         ["<a href=\"/car-wraps-champaign-county\">Wraps</a>", "Changes the color", "$800"],
         ["<a href=\"/membership\">Membership</a>", "Keeps it clean weekly", "$149/mo"],
@@ -277,8 +277,8 @@ const secondary = [
       ["compare", { eyebrow: "Compare", heading: "Ceramic vs. PPF vs. wrap", cols: ["Ceramic", "PPF", "Wrap"], rows: [
         ["Best for", "Gloss, easy washes", "Rock chips", "New color"],
         ["Stops rock chips", "No", "Yes", "Some"],
-        ["Lasts", "3, 6 or 10 years", "Years", "Years"],
-        ["From", "$1,100", "$800", "$2,400 (partials $800)"],
+        ["Lasts", "1, 3, 6 or 10 years", "Years", "Years"],
+        ["From", "$600", "$800", "$2,400 (partials $800)"],
         ["Learn more", "<a href=\"/ceramic-coating-champaign-county\">Ceramic</a>", "<a href=\"/ppf-champaign-county\">PPF</a>", "<a href=\"/car-wraps-champaign-county\">Wraps</a>"],
       ] }],
       ["related", [R.ceramic, R.ppf, R.wraps, R.correction]],
@@ -308,23 +308,20 @@ const quotePages = quoteOnly.map(([path, crumb, title, description, lead, svc, b
     ["related", path === "headlight" ? [R.headlight, R.packages, R.ceramic, R.contact] : [R.packages, R.ceramic, R.contact, R.reviews]],
   ],
 }));
-// Window tint: one carbon package, $299 estimate, booked on its own GHL calendar.
+// Window tint: carbon + ceramic film prices (rough estimates), booked on its own GHL calendar.
 const tp = quotePages.find((p) => p.path === "window-tint");
 Object.assign(tp, {
-  title: "Window Tint Champaign, IL – From $299 | The Gloss Spot",
-  description: "Window tint in Champaign, IL: carbon from $299, ceramic from $600. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.",
-  lead: "Carbon from $299. Ceramic from $600. Legal shades, done right.",
+  title: "Window Tint Champaign, IL – From $275 | The Gloss Spot",
+  description: "Window tint in Champaign, IL: carbon from $275, ceramic from $420. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.",
+  lead: "Carbon from $275. Ceramic from $420. Legal shades, done right.",
   ctas: ["book", "call"],
   noBook: true,
   blocks: [
     ["benefits", tp.blocks[0][1]],
-    ["compare", { eyebrow: "Pricing", heading: "Carbon or ceramic, whole car", cols: ["Carbon", "Ceramic"], rows: [
-      ["Sedans / cars", "From $299", "From $600"],
-      ["SUVs and bigger", "Call for a quote", "From $670"],
-      ["Best for", "Privacy and glare", "Max heat rejection"],
-    ] }],
+    ["compare", { eyebrow: "Pricing", heading: "Carbon film", cols: ["Sedan", "SUV"], rows: tint.carbon.map(([n, a, b]) => [n, `$${a}`, `$${b}`]) }],
+    ["compare", { eyebrow: "Pricing", heading: "Ceramic film", cols: ["Sedan", "SUV"], rows: tint.ceramic.map(([n, a, b]) => [n, `$${a}`, `$${b}`]) }],
     ["text", { eyebrow: "Rough estimates", heading: "Every car is a little different", paras: [
-      "These prices are rough estimates so you know what to expect. Every window gets tinted within Illinois legal limits.",
+      "These prices are rough estimates so you know what to expect. Pricing may vary by vehicle; cargo vans, Sprinters and oversized vehicles are custom quoted. Every window is tinted to Illinois legal limits.",
       "Your exact price depends on your vehicle. Call or text us for a quote. We're flexible and reasonable on pricing and scheduling.",
     ] }],
     ["calEmbed", { calendarId: biz.ghlTintCalendarId, heading: "Book your tint", sub: "Saturday and Sunday, 6 AM to 5 PM. Drop it off and we'll take care of it.", title: "Book window tint", campaign: "window-tint" }],

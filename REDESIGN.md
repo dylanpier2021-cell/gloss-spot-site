@@ -119,21 +119,21 @@ New redirects added: `/members` → `/membership`, `/packages` → `/packages-ch
 ### /ceramic-coating-champaign-county
 
 - **Title** (57): Ceramic Coating Champaign, IL – Book Now | The Gloss Spot
-- **Meta** (139): Ceramic coating in Champaign, IL with paint correction included. 3, 6 and 10-year coatings from $1,100. Book online or get a quote by text.
+- **Meta** (115): Ceramic coating in Champaign, IL. 1, 3, 6 and 10-year coatings from $600. Book online or get a quote by text today.
 - **H1:** Ceramic Coating in Champaign, IL
 - **Hero line:** Years of gloss and easy washes. Paint correction included.
 - **Buttons:** Book Now · Get a Quote
-- **Body words:** 65 (limit 300, FAQ excluded)
+- **Body words:** 66 (limit 300, FAQ excluded)
 
 - **Water beads right off**: Rain and road grime rinse away with less scrubbing.
 - **Correction included**: We polish your paint first, so the coating locks in a clean finish.
-- **3, 6 or 10 years**: Pick the protection that fits how long you'll keep the car.
+- **1, 3, 6 or 10 years**: Pick the protection that fits how long you'll keep the car.
 - _Price cards: ceramic_
 
 **FAQ** (with FAQPage schema)
 
-- **How long does ceramic coating last?** We offer 3-year, 6-year and 10-year coatings. Regular hand washes keep it performing its best for the full term.
-- **How much is ceramic coating in Champaign?** A 3-year coating starts at $1,100 for a coupe, $1,350 for a sedan, $1,600 for an SUV or truck and $1,850 for a minivan or large SUV.
+- **How long does ceramic coating last?** We offer 1-year, 3-year, 6-year and 10-year coatings. The 6-year needs $50 maintenance every other month, and the 10-year needs $50 maintenance every month.
+- **How much is ceramic coating in Champaign?** A 1-year coating is $600 for a coupe or sedan, $700 for an SUV or truck and $800 for a minivan or large SUV. A 3-year coating is $1,100, $1,350, $1,600 and $1,850. Prices can vary by vehicle condition.
 - **Is paint correction included with ceramic coating?** Yes. Every ceramic package includes paint correction, so the coating locks in a corrected finish.
 - **Is ceramic coating better than wax?** Wax lasts weeks. Ceramic bonds to your paint and lasts years, with easier washes the whole time.
 - **How long will you need my car?** Coating takes prep, correction and cure time, so plan to leave it with us. You'll get an exact pickup time when you book.
@@ -262,7 +262,7 @@ New redirects added: `/members` → `/membership`, `/packages` → `/packages-ch
 |---|---|---|
 | Detailing | Cleans inside and out | $90 |
 | Paint correction | Removes swirls and haze | $325 |
-| Ceramic coating | Years of gloss, easy washes | $1,100 |
+| Ceramic coating | Years of gloss, easy washes | $600 |
 | PPF | Stops rock chips | $800 |
 | Wraps | Changes the color | $800 |
 | Membership | Keeps it clean weekly | $149/mo |
@@ -396,31 +396,36 @@ Now every car comes to 606 N. Country Fair Dr, where we have the light, water an
 |---|---|---|---|
 | Best for | Gloss, easy washes | Rock chips | New color |
 | Stops rock chips | No | Yes | Some |
-| Lasts | 3, 6 or 10 years | Years | Years |
-| From | $1,100 | $800 | $2,400 (partials $800) |
+| Lasts | 1, 3, 6 or 10 years | Years | Years |
+| From | $600 | $800 | $2,400 (partials $800) |
 | Learn more | Ceramic | PPF | Wraps |
 
 ### /window-tint
 
-- **Title** (54): Window Tint Champaign, IL – From $299 | The Gloss Spot
-- **Meta** (139): Window tint in Champaign, IL: carbon from $299, ceramic from $600. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.
+- **Title** (54): Window Tint Champaign, IL – From $275 | The Gloss Spot
+- **Meta** (139): Window tint in Champaign, IL: carbon from $275, ceramic from $420. Legal shades, rough estimates. Book a weekend slot or call 217-600-2108.
 - **H1:** Window Tint in Champaign, IL
-- **Hero line:** Carbon from $299. Ceramic from $600. Legal shades, done right.
+- **Hero line:** Carbon from $275. Ceramic from $420. Legal shades, done right.
 - **Buttons:** Book Now · Call Now
 
 - **Less heat and glare**: Tint cuts heat and UV through the glass.
 - **More privacy**: Keep what's in your car out of sight.
 - **Weekend booking**: Book a Saturday or Sunday slot online.
-**Carbon or ceramic, whole car**
+**Carbon film**
 
-| | Carbon | Ceramic |
+| | Sedan | SUV |
 |---|---|---|
-| Sedans / cars | From $299 | From $600 |
-| SUVs and bigger | Call for a quote | From $670 |
-| Best for | Privacy and glare | Max heat rejection |
+| Sides + back glass | $275 | $300 |
+| Full, with windshield | $400 | $425 |
+**Ceramic film**
+
+| | Sedan | SUV |
+|---|---|---|
+| Sides + back glass | $420 | $450 |
+| Per side window | $75 | $75 |
 **Every car is a little different**
 
-These prices are rough estimates so you know what to expect. Every window gets tinted within Illinois legal limits.
+These prices are rough estimates so you know what to expect. Pricing may vary by vehicle; cargo vans, Sprinters and oversized vehicles are custom quoted. Every window is tinted to Illinois legal limits.
 
 Your exact price depends on your vehicle. Call or text us for a quote. We're flexible and reasonable on pricing and scheduling.
 
@@ -576,7 +581,7 @@ Robert Wengert
 - **How do I book?** Tap Book Now, pick a service, your vehicle and a time, then add your name and phone. Prefer to talk? Call or text 217-600-2108.
 - **Who will work on my car?** Dom and Dylan run the shop. One of us checks every car before it leaves.
 - **How long does a car detail take?** An Express takes about an hour and a Full Detail about three. A Lux Package with paint correction takes most of the day.
-- **How long does ceramic coating last?** We offer 3-year, 6-year and 10-year coatings. Regular hand washes keep it performing its best for the full term.
+- **How long does ceramic coating last?** We offer 1-year, 3-year, 6-year and 10-year coatings. The 6-year needs $50 maintenance every other month, and the 10-year needs $50 maintenance every month.
 - **Is paint correction included with ceramic coating?** Yes. Every ceramic package includes paint correction, so the coating locks in a corrected finish.
 - **Should I get PPF or ceramic coating?** PPF is a physical film that takes the hit from rock chips. Ceramic adds gloss and easy washing, and many owners do both.
 - **How much does a car wrap cost in Champaign?** Coupes and sedans are $2,400 to $2,700, SUVs and crossovers $2,900 to $3,200 and full-size trucks or large SUVs $3,300 to $3,600.
@@ -1234,8 +1239,8 @@ Every page carries one JSON-LD `@graph`: `AutoDetailing` (a LocalBusiness/Automo
             },
             "priceSpecification": {
               "@type": "PriceSpecification",
-              "minPrice": 1100,
-              "maxPrice": 2550,
+              "minPrice": 600,
+              "maxPrice": 1950,
               "priceCurrency": "USD"
             }
           },

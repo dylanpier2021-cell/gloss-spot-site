@@ -107,14 +107,19 @@ export const beforeAfter = [];
 export { default as media } from "./media.js";
 
 // ── Prices ──────────────────────────────────────────────────────────────────
-export const sizes = ["Coupe", "Sedan", "SUV / Truck", "Large 3-Row SUV"];
+export const sizes = ["Coupe", "Sedan", "SUV / Full-Size Truck", "Large 3-Row SUV"];
 export const ceramicSizes = ["Coupe", "Sedan", "SUV / Truck", "Minivan / Large SUV / Truck"];
 
 export const detailPackages = [
   {
     key: "express", name: "Express Detail", prices: [90, 100, 120, 145], hours: [1, 1, 1.25, 1.5],
-    short: "Quick vacuum, wipe-down and exterior wash.",
+    short: "Quick wash and clean. No wax or correction.",
     includes: ["Interior vacuum", "Dash and panel wipe-down", "Hand wash and dry", "Wheels and tires cleaned", "Windows cleaned"],
+  },
+  {
+    key: "interior", name: "Interior Only", prices: [150, 165, 190, 215], hours: [1.5, 1.75, 2, 2.25],
+    short: "Full interior detail.",
+    includes: ["Full interior vacuum, seats and mats", "Dash, panels and vents detailed", "Interior glass", "Door jambs wiped down"],
   },
   {
     key: "full", name: "Full Detail", prices: [225, 250, 285, 315], hours: [2.5, 2.75, 3, 3.5], popular: true,
@@ -130,14 +135,15 @@ export const detailPackages = [
 ];
 
 export const ceramic = {
-  tiers: ["3-Year", "6-Year", "10-Year"],
+  tiers: ["1-Year", "3-Year", "6-Year", "10-Year"],
   // rows follow ceramicSizes; columns follow tiers
   prices: [
-    [1100, 1450, 1800],
-    [1350, 1700, 2050],
-    [1600, 1950, 2300],
-    [1850, 2200, 2550],
+    [600, 1100, 1150, 1200],
+    [600, 1350, 1400, 1450],
+    [700, 1600, 1650, 1700],
+    [800, 1850, 1900, 1950],
   ],
+  maintenance: "6-year: $50 maintenance every other month. 10-year: $50 maintenance every month.",
   hours: 8,
   includes: ["Paint correction included with every package", "Decon wash and panel prep", "Ceramic coating on all painted surfaces", "Hydrophobic, slick, easy-wash finish"],
 };
@@ -164,6 +170,12 @@ export const wraps = {
     ["Old wrap removal", "$500 – $800"],
     ["Prep and edge resealing", "$150 – $350, if needed"],
   ],
+};
+
+// Window tint (rough estimates; installed to Illinois legal limits).
+export const tint = {
+  carbon: [["Sides + back glass", 275, 300], ["Full, with windshield", 400, 425]],
+  ceramic: [["Sides + back glass", 420, 450], ["Per side window", 75, 75]],
 };
 
 // Exterior-only weekly plan.
@@ -276,8 +288,8 @@ export const faqs = {
     ["Do I need to clean out my car first?", "Just take out valuables and anything you don't want moved. We handle the rest."],
   ],
   ceramic: [
-    ["How long does ceramic coating last?", "We offer 3-year, 6-year and 10-year coatings. Regular hand washes keep it performing its best for the full term."],
-    ["How much is ceramic coating in Champaign?", "A 3-year coating starts at $1,100 for a coupe, $1,350 for a sedan, $1,600 for an SUV or truck and $1,850 for a minivan or large SUV."],
+    ["How long does ceramic coating last?", "We offer 1-year, 3-year, 6-year and 10-year coatings. The 6-year needs $50 maintenance every other month, and the 10-year needs $50 maintenance every month."],
+    ["How much is ceramic coating in Champaign?", "A 1-year coating is $600 for a coupe or sedan, $700 for an SUV or truck and $800 for a minivan or large SUV. A 3-year coating is $1,100, $1,350, $1,600 and $1,850. Prices can vary by vehicle condition."],
     ["Is paint correction included with ceramic coating?", "Yes. Every ceramic package includes paint correction, so the coating locks in a corrected finish."],
     ["Is ceramic coating better than wax?", "Wax lasts weeks. Ceramic bonds to your paint and lasts years, with easier washes the whole time."],
     ["How long will you need my car?", "Coating takes prep, correction and cure time, so plan to leave it with us. You'll get an exact pickup time when you book."],
