@@ -4,7 +4,7 @@
 import { biz, cities, posts, faqs, reviews } from "./content.js";
 
 const CALL = "Call 217-600-2108.";
-export const redirectsAdded = [["/members", "/membership"], ["/packages", "/packages-champaign-county"], ["/ceramic", "/ceramic-coating-champaign-county"], ["/paint-correction", "/paint-correction-champaign-county"], ["/ppf", "/ppf-champaign-county"], ["/car-wraps", "/car-wraps-champaign-county"], ["/blog/ceramic-vs-wax", "/blog"], ["/blog/detailing-cost", "/blog"], ["/blog/how-often", "/blog"], ["/blog/mobile-vs-shop", "/blog"]];
+export const redirectsAdded = [["/members", "/membership"], ["/packages", "/packages-champaign-county"], ["/ceramic", "/ceramic-coating-champaign-county"], ["/paint-correction", "/paint-correction-champaign-county"], ["/ppf", "/ppf-champaign-county"], ["/car-wraps", "/car-wraps-champaign-county"], ["/blog/ceramic-vs-wax", "/blog"], ["/blog/detailing-cost", "/blog/car-detailing-cost-champaign-county"], ["/blog/how-often", "/blog"], ["/blog/mobile-vs-shop", "/blog"]];
 
 // Related-service cards. [path, title, line]
 const R = {
@@ -532,7 +532,7 @@ const blogIndex = {
   blocks: [["postList"]],
 };
 const postPages = posts.map((p) => ({
-  path: `blog/${p.slug}`, post: p, crumb: p.title,
+  path: `blog/${p.slug}`, post: p, crumb: p.title, noCityH1: p.noCityH1,
   title: p.metaTitle, description: p.description,
   h1: p.h1.replace("Champaign, IL", "<em>Champaign, IL</em>"),
   lead: p.excerpt,

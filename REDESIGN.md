@@ -67,13 +67,14 @@ Every existing URL keeps its page. Pages that moved to a new URL 301 from the ol
 | /charleston | /charleston | Charleston car detailing |
 | /effingham | /effingham | Effingham car detailing |
 | /blog | /blog | Blog |
+| /blog/car-detailing-cost-champaign-county | /blog/car-detailing-cost-champaign-county | Cost of Car Detailing in Champaign County: A Proper Guide |
 | /privacy-policy | /privacy-policy | Privacy Policy |
 | /terms-and-conditions | /terms-and-conditions | Terms |
 | /404 | /404 | Not found |
 | /review | /review | Review funnel (unchanged) |
 | /feedback | /feedback | Review funnel (unchanged) |
 
-New redirects added: `/members` → `/membership`, `/packages` → `/packages-champaign-county`, `/ceramic` → `/ceramic-coating-champaign-county`, `/paint-correction` → `/paint-correction-champaign-county`, `/ppf` → `/ppf-champaign-county`, `/car-wraps` → `/car-wraps-champaign-county`, `/blog/ceramic-vs-wax` → `/blog`, `/blog/detailing-cost` → `/blog`, `/blog/how-often` → `/blog`, `/blog/mobile-vs-shop` → `/blog`
+New redirects added: `/members` → `/membership`, `/packages` → `/packages-champaign-county`, `/ceramic` → `/ceramic-coating-champaign-county`, `/paint-correction` → `/paint-correction-champaign-county`, `/ppf` → `/ppf-champaign-county`, `/car-wraps` → `/car-wraps-champaign-county`, `/blog/ceramic-vs-wax` → `/blog`, `/blog/detailing-cost` → `/blog/car-detailing-cost-champaign-county`, `/blog/how-often` → `/blog`, `/blog/mobile-vs-shop` → `/blog`
 
 ## 2. Page copy (title, meta description, H1, then body)
 
@@ -941,6 +942,46 @@ Robert Wengert
 - **Hero line:** Short answers from the guys doing the work.
 - **Buttons:** Book Now · Call Now
 
+
+### /blog/car-detailing-cost-champaign-county
+
+- **Title** (57): Cost of Car Detailing in Champaign County: A Proper Guide
+- **Meta** (151): See the real cost of car detailing in Champaign County, from interior cleans to full details and ceramic coatings, plus factors that change your price.
+- **H1:** Cost of Car Detailing in Champaign County: A Proper Guide
+- **Hero line:** Real local prices, from a quick interior clean to ceramic coating, and what changes your bill.
+- **Buttons:** Book Now · Call Now
+
+Car detailing in Champaign County ranges from $60 to $200 for interior detailing and $400+ for full interior and exterior detailing.
+The final price depends on your vehicle's size, condition, the type of detailing service, and any additional treatments you choose. Whether you need a basic interior cleaning or a complete vehicle makeover, understanding the pricing can help you plan your budget.
+In this guide, we'll break down car detailing costs in Champaign County and explain what influences the overall price.
+**Car Detailing Prices in Champaign County at a Glance**
+Here's what local shops and mobile detailers charge right now. The low end is usually a coupe or sedan, and the high end is a large SUV or truck.
+_(price table)_
+**What You Actually Get at Each Price**
+_(price table)_
+This is a vacuum, a wipe-down, and clean glass, usually done in under an hour. It's great for upkeep, but it won't fix stains, odors, or anything on the outside of the car.
+_(price table)_
+A light clean inside and out. Our Express Detail covers an interior vacuum, dash and panel wipe-down, hand wash, wheels, tires, and windows in about an hour. You can compare every option on our detailing packages page.
+_(price table)_
+This is where most people land. Our Full Detail runs $225 to $315 and takes about three hours, covering door jambs, seats, mats, vents, and windows inside and out.
+If the cabin is the real problem, our interior detailing page explains exactly what we clean.
+_(price table)_
+Paint correction machine-polishes out swirls and light scratches so the paint actually shines. Our Lux Package adds a one-step correction and sealant to a Full Detail for $325 to $450.
+Deeper multi-step work costs more. Read how it works on our paint correction page.
+_(price table)_
+Ceramic coatings around here start near $600 and climb past $2,500. Our ceramic coating runs $1,100 to $2,550, and paint correction is always included.
+Paint protection film starts at $800 for the areas that take the most hits. Not sure which one you need? Our protection guide compares ceramic, PPF, and wraps side by side.
+**What Can Affect The Pricing**
+Two cars can get the same package and still end up with different bills. These are the usual reasons:
+- Vehicle size: a three-row SUV has more seats, carpet, and paint to cover, so it often costs $50 to $100 more than a coupe for the same package
+- Condition: pet hair, spilled coffee, sand, and winter salt all add time, and some local shops charge a flat $50 extra just for pet hair
+- Paint condition: swirls and oxidation have to be corrected before a sealant or coating will look right
+- Coating length: a 3-year ceramic costs less than a 10-year one, and on our menu each step up adds about $350
+- Mobile or shop: mobile service saves you a trip, while a shop gives the detailer good lighting, clean water, and a controlled space for paint work
+- Add-ons: extras like headlight restoration sit on top of the base price
+**Get an Exact Price for Your Car**
+Our shop is at 606 N. Country Fair Dr in Champaign, and we see drivers from Urbana, Savoy, Mahomet and across the county.
+Dom or Dylan checks every car before it leaves, so you always know who stands behind the work. Book online in about 30 seconds, or text us a photo for a quick quote.
 
 ### /privacy-policy
 

@@ -311,6 +311,7 @@ function calculatorBlock() {
 function postBody(p) {
   return p.body.map(([t, v]) => {
     if (t === "h2") return `<h2>${v}</h2>`;
+    if (t === "h3") return `<h3>${v}</h3>`;
     if (t === "p") return `<p>${v}</p>`;
     if (t === "ul") return `<ul class="incl">${v.map((x) => `<li>${icon("check")}${x}</li>`).join("")}</ul>`;
     if (t === "table") return `<div class="cmp-wrap"><table class="cmp">${v.map((r, i) => `<tr>${r.map((c, j) => (i === 0 || j === 0 ? `<th${i === 0 ? ' scope="col"' : ' scope="row"'}>${c}</th>` : `<td>${c}</td>`)).join("")}</tr>`).join("")}</table></div>`;

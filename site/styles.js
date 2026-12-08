@@ -236,6 +236,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .txt h2{margin-bottom:18px}
 .txt p{color:#d5dde0;font-size:1.06rem}
 .post h2{font-size:clamp(1.9rem,5vw,2.6rem);margin:34px 0 12px}
+.post h3{font-size:1.15rem;margin:26px 0 8px}
 .legal h2{font-size:1.9rem;margin:28px 0 10px}
 .cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .cmp{width:100%;border-collapse:collapse;min-width:520px;font-size:.95rem}
