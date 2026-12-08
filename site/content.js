@@ -362,7 +362,7 @@ export const posts = [
       ["table", [
         ["Service", "What's usually included", "Typical local price"],
         ["Quick interior clean", "Vacuum, wipe-down, glass", "$60 to $80"],
-        ["Interior detail", "Seats, carpets, stains, vents", "$125 to $250"],
+        ["Interior detail", "Seats, carpets, stains, vents", "$60 to $200"],
         ["Exterior detail", "Hand wash, wheels, sealant", "$75 to $180"],
         ["Full detail", "Interior and exterior together", "$200 to $350"],
         ["Full detail with paint correction", "Machine polish plus sealant", "$325 to $850"],
