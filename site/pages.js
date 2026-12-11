@@ -532,7 +532,7 @@ const blogIndex = {
   blocks: [["postList"]],
 };
 const postPages = posts.map((p) => ({
-  path: `blog/${p.slug}`, post: p, crumb: p.title, noCityH1: p.noCityH1,
+  path: `blog/${p.slug}`, post: p, crumb: p.title, noCityH1: p.noCityH1, exactMeta: p.exactMeta,
   title: p.metaTitle, description: p.description,
   h1: p.h1.replace("Champaign, IL", "<em>Champaign, IL</em>"),
   lead: p.excerpt,
